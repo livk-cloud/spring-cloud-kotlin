@@ -1,6 +1,6 @@
 [versions]
 spring-boot = "4.2.0"
-spring-cloud = "2026.0.0"
+spring-cloud = "2026.0.1"
 kotlin = "2.5.0"
 kotlin-ksp = "2.3.15"
 bouncycastle = "1.87"
