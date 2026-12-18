@@ -1,5 +1,5 @@
 [versions]
-spring-boot = "4.2.0"
+spring-boot = "4.2.1"
 spring-cloud = "2026.0.0"
 kotlin = "2.5.0"
 kotlin-ksp = "2.3.15"
